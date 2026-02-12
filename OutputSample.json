@@ -1,0 +1,240 @@
+{
+  "status": "ok",
+  "totalResults": 36,
+  "articles": [
+    {
+      "source": {
+        "id": null,
+        "name": "CNBC"
+      },
+      "author": "Hayley Cuccinello",
+      "title": "Advisors to the ultra rich say AI isn't a gamechanger for landing new clients - CNBC",
+      "description": "Referrals are still the name of the game when it comes to earning the trust of the ultra-rich.",
+      "url": "https://www.cnbc.com/2026/01/23/wealth-client-prospecting-ria-ai.html",
+      "urlToImage": "https://image.cnbcfm.com/api/v1/image/108255056-1769013549916-gettyimages-1521580109-dsc00409.jpeg?v=1769017056&w=1920&h=1080",
+      "publishedAt": "2026-01-23T12:30:01Z",
+      "content": "A version of this article first appeared in CNBC's Inside Wealth newsletter with Robert Frank, a weekly guide to the high-net-worth investor and consumer. Sign up to receive future editions, straight… [+5379 chars]"
+    },
+    {
+      "source": {
+        "id": "fortune",
+        "name": "Fortune"
+      },
+      "author": null,
+      "title": "Wall Street celebrates the end of Trump’s Greenland tariff threats and expects the Supreme Court will kill the rest of them - Fortune",
+      "description": null,
+      "url": "https://fortune.com/2026/01/23/stocks-trump-greenland-us-supreme-court-tariffs/",
+      "urlToImage": null,
+      "publishedAt": "2026-01-23T11:48:00Z",
+      "content": null
+    },
+    {
+      "source": {
+        "id": "bloomberg",
+        "name": "Bloomberg"
+      },
+      "author": null,
+      "title": "China Tells Alibaba, Tech Firms to Prep Nvidia H200 Orders - Bloomberg.com",
+      "description": "Chinese officials have told the country’s largest tech firms including Alibaba Group Holding Ltd. they can prepare orders for Nvidia Corp.’s H200 AI chips, suggesting Beijing is close to formally approving imports of components essential to running artificial…",
+      "url": "https://www.bloomberg.com/news/articles/2026-01-23/china-tells-alibaba-top-tech-firms-to-prep-nvidia-h200-orders",
+      "urlToImage": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iiJ0JG9c7a0w/v0/1200x800.jpg",
+      "publishedAt": "2026-01-23T11:31:30Z",
+      "content": "Chinese officials have told the countrys largest tech firms including Alibaba Group Holding Ltd. they can prepare orders for Nvidia Corp.s H200 AI chips, suggesting Beijing is close to formally appro… [+606 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Forbes"
+      },
+      "author": "Thomas Brewster",
+      "title": "Microsoft Gave FBI Keys To Unlock Encrypted Data, Exposing Major Privacy Flaw - Forbes",
+      "description": "The tech giant said providing encryption keys was a standard response to a court order. But companies like Apple and Meta set up their systems so such a privacy violation isn’t possible.",
+      "url": "https://www.forbes.com/sites/thomasbrewster/2026/01/22/microsoft-gave-fbi-keys-to-unlock-bitlocker-encrypted-data/",
+      "urlToImage": "https://imageio.forbes.com/specials-images/imageserve/697298211a00c61e0b5fc824/0x0.jpg?format=jpg&height=900&width=1600&fit=bounds",
+      "publishedAt": "2026-01-23T11:30:00Z",
+      "content": "Microsoft says it will provide encryption keys for Windows PC data protected by BitLocker where it has access to them and it's received a valid warrant.\r\ngetty\r\nEarly last year, the FBI served Micros… [+6777 chars]"
+    },
+    {
+      "source": {
+        "id": "axios",
+        "name": "Axios"
+      },
+      "author": "Julianna Bragg",
+      "title": "Trump sues JPMorgan Chase for $5 billion over alleged debanking - Axios",
+      "description": "\"While we regret President Trump has sued us, we believe the suit has no merit,\" JPMC said.",
+      "url": "https://www.axios.com/2026/01/22/trump-lawsuit-jpmorgan-chase",
+      "urlToImage": "https://images.axios.com/vKfQJ0IEY_ywrwli5nxgVugRQWQ=/0x0:3691x2076/1366x768/2026/01/22/1769105529719.jpeg",
+      "publishedAt": "2026-01-23T07:50:03Z",
+      "content": "\u003Cul\u003E\u003Cli\u003EThe complaint alleges that Trump and his various businesses were given 60 days' notice before the accounts were closed, and that JPMorgan failed to provide a reason for terminating them. \u003C/li… [+1450 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "MyNorthwest.com"
+      },
+      "author": "MyNorthwest Staff",
+      "title": "Amazon braces for another major round of layoffs, 14,000 jobs at risk - mynorthwest.com",
+      "description": "Amazon is expected to undergo another round of layoffs next week, according to an exclusive report from Reuters.",
+      "url": "https://mynorthwest.com/local/amazon-layoffs-14000-jobs-at-risk/4192118",
+      "urlToImage": "https://mynorthwest.com/wp-content/uploads/2026/01/Untitled-design-2026-01-22T220152.187.jpg",
+      "publishedAt": "2026-01-23T06:19:03Z",
+      "content": "Amazon is expected to undergo another round of layoffs next week, according to an exclusive report from Reuters, in an effort to trim its workforce by approximately 30,000 employees.\r\nThis is conside… [+3005 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "CNET"
+      },
+      "author": "See full bio",
+      "title": "'Is Microsoft Down?' Outlook and Teams Go Dark in Widespread Outage - CNET",
+      "description": "It's not just you: Numerous Microsoft services weren't working for most of Thursday.",
+      "url": "https://www.cnet.com/tech/is-microsoft-down-outlook-and-teams-go-dark-in-widespread-outage/",
+      "urlToImage": "https://www.cnet.com/a/img/resize/069df0f098db98a8d57f31adbbf4a2a8c5cba57a/hub/2024/07/19/d203483a-0f10-4c6c-8647-9219b50b1b5b/microsoft-logo-on-violet-background.png?auto=webp&fit=crop&height=675&width=1200",
+      "publishedAt": "2026-01-23T04:47:00Z",
+      "content": "Thursday was a tough work day for many -- or maybe, a great one, depending on how eager you are to access work-related programs. Microsoft services, including Outlook, Teams, and Microsoft 365, exper… [+1524 chars]"
+    },
+    {
+      "source": {
+        "id": "the-wall-street-journal",
+        "name": "The Wall Street Journal"
+      },
+      "author": "The Wall Street Journal",
+      "title": "Intel Returns to Losses as Supply Shortages and Spending Weigh on Q4 Results and Forecast - The Wall Street Journal",
+      "description": null,
+      "url": "https://www.wsj.com/business/earnings/intel-intl-q4-earnings-report-2025-9271b096",
+      "urlToImage": null,
+      "publishedAt": "2026-01-22T23:52:00Z",
+      "content": null
+    },
+    {
+      "source": {
+        "id": "bloomberg",
+        "name": "Bloomberg"
+      },
+      "author": "Hadriana Lowenkron, Katy O'Donnell",
+      "title": "Trump Reverses Course on Plan Allowing Homebuyers to Tap 401(k)s - Bloomberg.com",
+      "description": "President Donald Trump threw cold water on a policy his administration was developing to allow savers in 401(k) retirement plans to use some of that money for down payments on homes — a proposal that had been a key part of his efforts to address voters’ affor…",
+      "url": "https://www.bloomberg.com/news/articles/2026-01-22/trump-reverses-course-on-plan-allowing-homebuyers-to-tap-401-k-s",
+      "urlToImage": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/irBKWCJtHZJU/v1/1200x800.jpg",
+      "publishedAt": "2026-01-22T22:55:38Z",
+      "content": "President Donald Trump threw cold water on a policy his administration was developing to allow savers in 401(k) retirement plans to use some of that money for down payments on homes a proposal that h… [+324 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Barron's"
+      },
+      "author": "Paul R. La Monica",
+      "title": "BitGo Is 2026’s First Big IPO. It May Set the Stage for Anthropic and SpaceX. - Barron's",
+      "description": "",
+      "url": "https://www.barrons.com/articles/bitgo-ipo-pricing-stock-spacex-openai-a4422699",
+      "urlToImage": "https://images.barrons.com/im-01999912/social",
+      "publishedAt": "2026-01-22T21:41:00Z",
+      "content": "This new years first big initial public offering is ready to go.BitGo Holdings, that is. And its off to a decent start, with shares rising nearly 3% on their first day, though the stock lost steam in… [+58 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Sec.gov"
+      },
+      "author": null,
+      "title": "SEC and CFTC to Hold Joint Event on Harmonization, U.S. Financial Leadership in the Crypto Era - SEC.gov",
+      "description": null,
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-13",
+      "urlToImage": null,
+      "publishedAt": "2026-01-22T21:35:35Z",
+      "content": "Washington D.C., Jan. 22, 2026 Securities and Exchange Commission Chairman Paul S. Atkins and Commodity Futures Trading Commission Chairman Michael S. Selig will hold a joint event on Tuesday, Jan. 2… [+1486 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Capitalone.com"
+      },
+      "author": null,
+      "title": "Capital One to Acquire Brex - Capital One",
+      "description": "MCLEAN, Va. & SAN FRANCISCO --(BUSINESS WIRE)--Jan. 22, 2026-- Capital One Financial Corporation (NYSE: COF) today announced that it has entered into a definitive agreement to acquire Brex , in a combination of stock and cash transaction valued at $5.15 billi…",
+      "url": "https://investor.capitalone.com/news-releases/news-release-details/capital-one-acquire-brex/",
+      "urlToImage": null,
+      "publishedAt": "2026-01-22T21:32:02Z",
+      "content": "MCLEAN, Va.\r\n &amp; SAN FRANCISCO\r\n--(BUSINESS WIRE)--Jan. 22, 2026-- Capital One Financial Corporation\r\n (NYSE: COF) today announced that it has entered into a definitive agreement to acquire Brex\r\n… [+5748 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Investor's Business Daily"
+      },
+      "author": null,
+      "title": "Gold Prices Jumped On Trump’s Greenland Spat. Why They Might Keep Rising. - Investor's Business Daily",
+      "description": "There are still long-term reasons to be bullish about gold prices.",
+      "url": "https://www.investors.com/news/gold-prices-jump-trump-greenland-keep-rising/",
+      "urlToImage": "https://www.investors.com/wp-content/uploads/2025/09/Stock-GoldBars-chart-adobe.jpg",
+      "publishedAt": "2026-01-22T21:16:00Z",
+      "content": "Information in Investors Business Daily is for informational and educational purposes only and should not be construed as an offer, recommendation, solicitation, or rating to buy or sell securities. … [+1064 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "InsideEVs "
+      },
+      "author": "Patrick George",
+      "title": "2027 Chevy Bolt Production Will End Next Year As Plant Shifts To Gas - InsideEVs",
+      "description": "A gas-powered Buick is moving from China to Kansas, but at the expense of the new $30,000 Chevy Bolt.",
+      "url": "https://insideevs.com/news/785214/2027-chevrolet-bolt-limited-run/",
+      "urlToImage": "https://cdn.motor1.com/images/mgl/MkMjAE/s1/2027-chevrolet-bolt.jpg",
+      "publishedAt": "2026-01-22T21:04:00Z",
+      "content": "\u003Cul\u003E\u003Cli\u003EThe heavily updated 2027 Chevrolet Bolt was said to be \"limited-production.\" Now we know just how limited.\u003C/li\u003E\u003Cli\u003EGeneral Motors officials told Bloomberg the Bolt will only be made at its Ka… [+3200 chars]"
+    },
+    {
+      "source": {
+        "id": "wired",
+        "name": "Wired"
+      },
+      "author": "Aarian Marshall",
+      "title": "Elon Musk Sure Made Lots of Predictions at Davos - WIRED",
+      "description": "Humanoid robots, space travel, the science of aging—Musk weighed in on all of it at this week’s World Economic Forum. But his predictions rarely work out the way he says they will.",
+      "url": "https://www.wired.com/story/elon-musk-sure-made-lots-of-predictions-at-davos/",
+      "urlToImage": "https://media.wired.com/photos/69725edc4987ee01eb7d27c9/191:100/w_1280,c_limit/Elon-Musk-Predictions-Davos-Gear-2256975235.jpg",
+      "publishedAt": "2026-01-22T20:57:00Z",
+      "content": "Elon Musk, the richest man on earth, is very good at making money. His track record of predicting the future is less stellar.\r\nThrough the years, Musk has made several outlandish forecastsabout self-… [+4988 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "SlashGear"
+      },
+      "author": "Caroline Anschutz",
+      "title": "We Finally Know What Caused The Verizon Outage, And It Wasn't What Many Assumed - SlashGear",
+      "description": "Cellular outages can impact healthcare, work, transportation, and more. Verizon finally discovered what caused disruptions in mid-January 2026.",
+      "url": "https://www.slashgear.com/2082557/verizon-outage-cause-january-2026/",
+      "urlToImage": "https://www.slashgear.com/img/gallery/we-finally-know-what-caused-the-verizon-outage-and-it-wasnt-what-many-assumed/l-intro-1769112876.jpg",
+      "publishedAt": "2026-01-22T20:45:00Z",
+      "content": "In mid-January 2026, you may have looked down at your cell phone to check the time or send a text and realized that you had no service. Instead, your display may have read \"SOS.\" If that's the case, … [+1225 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "TheStreet"
+      },
+      "author": "Tobi Opeyemi Amure, Celine Provini",
+      "title": "Trump’s Davos message hints at a costly shift for consumers - thestreet.com",
+      "description": "President Trump’s Davos message leaves important questions hanging for your wallet.",
+      "url": "https://www.thestreet.com/economy/trumps-davos-message-hints-at-a-costly-shift-for-consumers",
+      "urlToImage": "https://www.thestreet.com/.image/w_1200,h_630,g_auto,c_fill/NDA6MDAwMDAwMDAyODU1NjQw/rome-georgia-march-09-republican-presidential-candidate-and-former-us-president-donald-trump-addresses-a-campaign-rally-at-the-forum-river-center-march-09-2024-in-rome-georgia-both-trump-and-president.jpg",
+      "publishedAt": "2026-01-22T20:17:00Z",
+      "content": "Key Points\r\n\u003Cul\u003E\u003Cli\u003EPresident Donald Trump touted strong U.S. economic growth and low inflation at Davos, citing favorable statistics.\u003C/li\u003E\u003Cli\u003EEconomists dispute his claims, highlighting the impact o… [+8124 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Delta.com"
+      },
+      "author": null,
+      "title": "Winter Storm Fern update: Delta cancels flights in five states, expands waivers for customers to adjust travel - Delta News Hub",
+      "description": "Due to expected conditions, flight cancelations are necessary at select airports in North Texas, Oklahoma, Arkansas, Louisiana and Tennessee to ensure the safety of Delta's customers and people.",
+      "url": "https://news.delta.com/winter-storm-fern-update-delta-cancels-flights-five-states-expands-waivers-customers-adjust-travel",
+      "urlToImage": "https://news.delta.com/sites/default/files/styles/twitter_share_1200/public/2025-01/deice_2.jpg?itok=33vWMkQ-",
+      "publishedAt": "2026-01-22T19:30:00Z",
+      "content": "As the winter storm system moves east, current forecasts indicate significant snowfall in Oklahoma and accumulating ice throughout Northern Texas beginning Friday evening.\r\nDue to these expected cond… [+3032 chars]"
+    }
+  ]
+}
